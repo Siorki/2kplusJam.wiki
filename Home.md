@@ -24,7 +24,7 @@ Comanche uses 500k steps and 6x6 squares and the result is quite hilly yet looks
 Maximum overcast uses 1M steps and 9x9 squares, the result is reused for clouds, and while it is hard to notice in the demo, the algorithm grows recurring patterns.
 Voxel race uses 5M steps for the ground and 2M for the clouds (in a different array). The patterns are clearly visible from the sky :
 
-(Illustration coming next)
+![Landscape step by step](https://raw.github.com/Siorki/2kplusJam/master/2020-shift/wiki_images/landscape_steps.gif)
 
 Finally, the ground is flattened to pave the road. Starting at (0,0), 4000 sections of road are drawn, each with pseudorandom length and curvature. On each step, the whole width of the road is levelled to the same height as its center. The array ``color``, organized the same way as the heightmap, identifies the track with values 1 to 3. The last sections are marked as 4, and this value is directly tested during the race to detect that the player reached the end.
 
@@ -62,6 +62,7 @@ The index of the track is given as a seed to the generating algorithm and featur
 
 The starting point is always the same, and heightmap itself doesn't change, except for the area flattened by the road.
 
+![Four environments](https://raw.github.com/Siorki/2kplusJam/master/2020-shift/wiki_images/environments.png)
 
 # Sound FX
 
