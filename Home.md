@@ -20,9 +20,9 @@ Direction | south | east | north | west
 
 The heightmap is seen as a torus with coordinates being taken modulo 1024, thus it can be tiled ad infinitum with no visible seam. 
 
-Comanche uses 500k steps and 6x6 squares and the result is quite hilly yet looks pretty much random.
-Maximum overcast uses 1M steps and 9x9 squares, the result is reused for clouds, and while it is hard to notice in the demo, the algorithm grows recurring patterns.
-Voxel race uses 5M steps for the ground and 2M for the clouds (in a different array). The patterns are clearly visible from the sky :
+* Comanche uses 500k steps and 6x6 squares and the result is quite hilly yet looks pretty much random.
+* Maximum overcast uses 1M steps and 9x9 squares, the result is reused for clouds, and while it is hard to notice in the demo, the algorithm grows recurring patterns.
+* Voxel race uses 5M steps for the ground and 2M for the clouds (in a different array). The patterns are clearly visible from the sky :
 
 ![Landscape step by step](https://raw.github.com/Siorki/2kplusJam/master/2020-shift/wiki_images/landscape_steps.gif)
 
